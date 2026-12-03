@@ -1,0 +1,48 @@
+{
+  "name": "control-acceso-qr-db",
+  "version": "1.0.0",
+  "description": "Base de datos PostgreSQL para control de acceso y préstamo de equipo escolar con credenciales QR",
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "reset": "node run.js reset",
+    "usuario": "node run.js usuario",
+    "usuarios": "node run.js usuarios",
+    "entrada": "node run.js entrada",
+    "salida": "node run.js salida",
+    "historial": "node run.js historial",
+    "asistencia": "node run.js asistencia",
+    "equipos": "node run.js equipos",
+    "dispositivos": "node run.js dispositivos",
+    "categorias": "node run.js categorias",
+    "equipo": "node run.js equipo",
+    "prestar": "node run.js prestar",
+    "devolver": "node run.js devolver",
+    "mis-prestamos": "node run.js mis_prestamos",
+    "historial-equipo": "node run.js historial_equipo",
+    "prestamos-activos": "node run.js prestamos_activos",
+    "alta-usuario": "node run.js alta_usuario",
+    "roles": "node run.js roles",
+    "proveedores": "node run.js proveedores",
+    "dashboard": "node run.js dashboard",
+    "q1": "node run.js q1",
+    "q2": "node run.js q2",
+    "q3": "node run.js q3",
+    "q4": "node run.js q4",
+    "q5": "node run.js q5",
+    "q6": "node run.js q6",
+    "q7": "node run.js q7",
+    "q8": "node run.js q8",
+    "q9": "node run.js q9",
+    "q10": "node run.js q10",
+    "q11": "node run.js q11",
+    "q12": "node run.js q12",
+    "q13": "node run.js q13",
+    "sql": "node run.js sql"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
