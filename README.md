@@ -1,4 +1,4 @@
-# Proyecto POO - Sistema de control de acceso y préstamo de equipo con QR
+# Proyecto DB - Sistema de control de acceso y préstamo de equipo con QR
 
 Proyecto final de Bases de Datos. Es una base de datos PostgreSQL (en Supabase) para registrar las entradas y salidas de las personas y el préstamo de equipo escolar. Cada persona y cada equipo tiene un código QR: un escaneo registra una entrada, una salida, un préstamo o una devolución.
 
